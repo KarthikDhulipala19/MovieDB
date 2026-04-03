@@ -1,0 +1,138 @@
+.loading-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(67, 65, 61);
+}
+
+.movie-details-view-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0px 20px 0px 20px;
+  background-color: rgb(0, 0, 0);
+}
+
+.movie-details-content {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+}
+
+.movie-img {
+  width: 40%;
+  height: 100%;
+  border-radius: 12px;
+}
+
+.movie-details {
+  padding: 20px;
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+}
+
+.movie-heading {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 32px;
+  margin-bottom: 2px;
+}
+
+.ratings {
+  margin: 5px 0px 5px 0px;
+  font-family: 'Roboto';
+  font-size: 18px;
+  color: gold;
+  font-weight: bold;
+}
+
+.runtime {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 16px;
+}
+
+.release-date {
+  color: #dee4d7e7;
+  font-family: 'Roboto';
+  font-size: 16px;
+  margin: 5px 0px 5px 0px;
+}
+
+.overview {
+  color: #ffffff;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 16px;
+  line-height: 1.5;
+  word-spacing: 2;
+}
+
+.genres-item {
+  margin-top: 0px;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-style: italic;
+}
+
+.genres-span {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.cast-head {
+  color: #ffffff;
+  margin-left: 20px;
+  align-self: flex-start;
+}
+
+.cast-details-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.cast-members {
+  flex: 0 1 auto;
+  width: 200px;
+  margin: 10px;
+  text-align: center;
+  background: #1a1a1a;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.actor-photo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.actor-name {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.character-name {
+  color: #cccccc;
+  font-family: 'Roboto';
+  font-size: 12px;
+  margin: 5px 0;
+}

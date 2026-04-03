@@ -1,0 +1,33 @@
+.popular-page-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(67, 65, 61);
+}
+
+.popular-content-container {
+  margin: 15px;
+  list-style-type: none;
+  color: #ffffff;
+  font-family: 'Roboto';
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  flex: 0 1 auto;
+}
+
+.loading-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(67, 65, 61);
+}
+
+.pagination-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

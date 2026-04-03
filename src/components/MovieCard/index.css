@@ -1,0 +1,52 @@
+.movie-card-container {
+  max-width: 200px;
+  width: 65%;
+  height: 300px;
+  background-color: rgb(25, 23, 23);
+  padding: 20px;
+  box-shadow: 8px 10px 16px rgb(34, 61, 215, 0.3);
+  border-radius: 12px;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 auto;
+}
+
+.movie-poster {
+  height: 60%;
+}
+
+.title-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+}
+
+.title {
+  text-align: left;
+  font-size: 0.8rem;
+}
+
+.rating {
+  text-align: right;
+  font-size: 0.8rem;
+  color: #d7d24e;
+}
+
+.view-details-btn {
+  background-color: rgb(69, 69, 154);
+  color: #ffffff;
+  padding: 8px 16px 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  width: 100%;
+  margin-top: 0px;
+  font-weight: bold;
+}
+
+.nav-link {
+  text-decoration: none;
+}

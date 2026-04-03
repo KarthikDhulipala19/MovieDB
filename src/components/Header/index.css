@@ -1,0 +1,73 @@
+.navbar-container {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(16, 18, 20);
+  height: 100px;
+}
+
+.navigation-content-container {
+  display: flex;
+  align-items: center;
+}
+
+.movieDB-heading {
+  font-family: 'Roboto';
+  color: #ffffff;
+}
+
+.nav-list-container {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 10px;
+  list-style-type: none;
+}
+
+.nav-list-item {
+  margin-right: 10px;
+  margin-left: 10px;
+  color: #ffffff;
+  cursor: pointer;
+  outline: none;
+}
+
+.movie-input-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 8px 16px 10px 8px;
+  border-radius: 6px;
+  border: none;
+  width: 30%;
+}
+
+.movie-search-container {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+.link-head {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.search-btn {
+  background-color: transparent;
+  border: 1px solid #000000;
+  outline: none;
+  cursor: pointer;
+  color: #004cff;
+  font-size: 14px;
+}
+
+.nav-btn {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  color: #ffffff;
+}
